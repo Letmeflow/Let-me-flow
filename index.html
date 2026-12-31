@@ -200,20 +200,12 @@
         font-size:1.55rem;font-weight:600;line-height:1.12;
       }
       .sub{display:block;margin-top:3px;font-size:.95rem;font-weight:300;line-height:1.4;color:var(--muted)}
-      .arrow{flex:0 0 auto;color:var(--gold);display:grid;place-items:center;width:28px;height:28px}
-      .arrow svg{width:18px;height:18px}
 
       .link.featured{
         position:relative;overflow:hidden;
         background:linear-gradient(135deg, rgba(47,95,158,.5), rgba(47,95,158,.16) 60%);
         border-color:rgba(143,180,221,.45);
         padding:22px 18px;
-      }
-      .link.featured::before{
-        content:"";position:absolute;top:14px;right:16px;width:54px;height:18px;opacity:.9;
-        background:repeating-linear-gradient(90deg,var(--blue-soft) 0 3px,transparent 3px 9px);
-        -webkit-mask:linear-gradient(180deg,transparent 0 22%,#000 22% 78%,transparent 78%);
-                mask:linear-gradient(180deg,transparent 0 22%,#000 22% 78%,transparent 78%);
       }
       .link.featured .icon{background:var(--paper);color:var(--ink-2);border-color:transparent}
       .link.featured .title{font-size:1.85rem}
@@ -230,8 +222,6 @@
       }
       details.book summary::-webkit-details-marker{display:none}
       details.book summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:18px}
-      details.book .chev{transition:transform .3s ease}
-      details.book[open] .chev{transform:rotate(180deg)}
       .book-body{padding:0 18px 20px 80px}
       .book-body p{margin:0;font-weight:300;line-height:1.6;color:var(--muted);font-size:1rem}
       .book-body p + p{margin-top:10px}
@@ -291,7 +281,6 @@
         .link.featured .title{font-size:1.7rem;line-height:1.08}
         .link .sub{font-size:.98rem;line-height:1.45}
         .icon{width:42px;height:42px}
-        .arrow{width:22px}
       }
       @media (max-width:380px){
         .book-body{padding-left:18px}
@@ -345,9 +334,6 @@
                 <span class="title">Umani, a tempo</span>
                 <span class="sub">Restare umani nell’era delle macchine. Tutti i video della rubrica.</span>
               </span>
-              <span class="arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-              </span>
             </a>
           </li>
 
@@ -360,9 +346,6 @@
                 <span class="kicker">Rubrica video</span>
                 <span class="title">Identità di genere</span>
                 <span class="sub">Il percorso di transizione, leggero ma non superficiale: aspettative sociali e familiari, visione da fuori e da dentro, nome e riconoscimento. Tutti i video della rubrica.</span>
-              </span>
-              <span class="arrow" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
               </span>
             </a>
           </li>
@@ -377,9 +360,6 @@
                   <span class="kicker">Il libro</span>
                   <span class="title">Cosa resta di me</span>
                   <span class="sub">Identità personale, sociale e nel mondo.</span>
-                </span>
-                <span class="arrow chev" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
                 </span>
               </summary>
               <div class="book-body">
