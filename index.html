@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="light" />
     <meta name="description" content="Let Me Flow — un progetto sull’identità, la trasformazione e l’esperienza umana, di Federico Binetti." />
     <meta name="author" content="Federico Binetti" />
     <meta name="copyright" content="© 2026 Federico Binetti. Tutti i diritti riservati." />
@@ -43,11 +43,11 @@
         --blue:#2f5f9e;
         --blue-soft:#2f5f9e;
         --paper:#17233a;
-        --muted:#4a5a70;
+        --muted:#35455c;
         --gold:#2f5f9e;
         --leather:#5a2e22;
         --line:rgba(23,35,58,.16);
-        --card:rgba(255,255,255,.78);
+        --card:rgba(255,255,255,.94);
         --card-hover:rgba(255,255,255,.96);
       }
       *{box-sizing:border-box}
@@ -55,8 +55,8 @@
       body{
         margin:0;
         background:
-          radial-gradient(110% 60% at 85% -10%, rgba(47,95,158,.14), transparent 60%),
-          radial-gradient(80% 50% at -10% 110%, rgba(90,46,34,.10), transparent 55%),
+          radial-gradient(110% 60% at 85% -10%, rgba(47,95,158,.05), transparent 60%),
+          radial-gradient(80% 50% at -10% 110%, rgba(90,46,34,.04), transparent 55%),
           var(--ink);
         color:var(--paper);
         font-family:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -84,12 +84,12 @@
       .banner::after{
         content:"";position:absolute;inset:0;z-index:-1;
         background:
-          linear-gradient(180deg, rgba(8,20,40,.72) 0%, rgba(16,42,78,.28) 26%, rgba(16,42,78,.06) 48%, rgba(8,20,40,.38) 74%, rgba(10,20,36,.96) 100%),
-          linear-gradient(115deg, rgba(28,72,130,.42), transparent 55%);
+          linear-gradient(180deg, rgba(8,20,40,.58) 0%, rgba(8,20,40,.18) 26%, rgba(8,20,40,.02) 48%, rgba(8,20,40,.22) 74%, rgba(8,20,40,.82) 100%);
       }
       .banner-top{
         padding:30px 22px 0;
         text-align:center;
+        color:#ffffff;
       }
       /* Marchio ufficiale omino sopra la scritta LET ME FLOW. */
       .marchio-img{display:block;width:92px;height:auto;margin:0 auto 10px;filter:drop-shadow(0 0 10px rgba(246,242,235,.9)) drop-shadow(0 2px 14px rgba(246,242,235,.55))}
@@ -107,10 +107,10 @@
         display:flex;align-items:flex-end;justify-content:flex-end;gap:16px;
       }
       .banner-bottom .handle{
-        font-size:.92rem;font-weight:400;letter-spacing:.08em;color:var(--muted);
+        font-size:.92rem;font-weight:500;letter-spacing:.08em;color:#ffffff;text-shadow:0 1px 8px rgba(0,0,0,.85);
         text-decoration:none;padding:10px 4px 10px 0;
       }
-      .banner-bottom .handle:hover{color:var(--paper)}
+      .banner-bottom .handle:hover{color:#ffffff;text-decoration:underline}
       /* Firma vera di Federico (immagine trasparente, come nel post), in basso a destra */
       .firma-wrap{text-align:right}
       .firma-img{
@@ -204,7 +204,7 @@
 
       .link.featured{
         position:relative;overflow:hidden;
-        background:linear-gradient(135deg, rgba(47,95,158,.18), rgba(47,95,158,.06) 60%);
+        background:linear-gradient(135deg, rgba(47,95,158,.07), rgba(47,95,158,.02) 60%);
         border-color:rgba(47,95,158,.35);
         padding:22px 18px;
       }
@@ -256,7 +256,7 @@
 
       footer{
         padding:6px 20px 34px;text-align:center;
-        font-size:.82rem;font-weight:300;letter-spacing:.14em;color:rgba(74,90,112,.85);
+        font-size:.82rem;font-weight:300;letter-spacing:.14em;color:#35455c;
       }
 
       @media (min-width:900px){
