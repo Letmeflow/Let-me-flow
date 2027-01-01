@@ -38,25 +38,25 @@
     </style>
     <style>
       :root{
-        --ink:#0a1424;
+        --ink:#f7f3ec;
         --ink-2:#0e1d36;
         --blue:#2f5f9e;
-        --blue-soft:#8fb4dd;
-        --paper:#f4efe6;
-        --muted:#b9c4d4;
-        --gold:#8fb4dd;
+        --blue-soft:#2f5f9e;
+        --paper:#17233a;
+        --muted:#4a5a70;
+        --gold:#2f5f9e;
         --leather:#5a2e22;
-        --line:rgba(244,239,230,.16);
-        --card:rgba(255,255,255,.045);
-        --card-hover:rgba(255,255,255,.085);
+        --line:rgba(23,35,58,.16);
+        --card:rgba(255,255,255,.78);
+        --card-hover:rgba(255,255,255,.96);
       }
       *{box-sizing:border-box}
       html{scroll-behavior:smooth}
       body{
         margin:0;
         background:
-          radial-gradient(110% 60% at 85% -10%, rgba(47,95,158,.38), transparent 60%),
-          radial-gradient(80% 50% at -10% 110%, rgba(90,46,34,.35), transparent 55%),
+          radial-gradient(110% 60% at 85% -10%, rgba(47,95,158,.14), transparent 60%),
+          radial-gradient(80% 50% at -10% 110%, rgba(90,46,34,.10), transparent 55%),
           var(--ink);
         color:var(--paper);
         font-family:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -176,7 +176,7 @@
       }
       .link:hover,.link:focus-visible{
         background:var(--card-hover);
-        border-color:rgba(143,180,221,.55);
+        border-color:rgba(47,95,158,.45);
         transform:translateY(-1px);
         outline:none;
       }
@@ -186,7 +186,7 @@
         display:grid;place-items:center;
         border:1px solid rgba(143,180,221,.5);
         color:var(--gold);
-        background:rgba(10,20,36,.45);
+        background:rgba(255,255,255,.65);
       }
       .icon svg{width:21px;height:21px}
       .text{flex:1 1 auto;min-width:0}
@@ -204,8 +204,8 @@
 
       .link.featured{
         position:relative;overflow:hidden;
-        background:linear-gradient(135deg, rgba(47,95,158,.5), rgba(47,95,158,.16) 60%);
-        border-color:rgba(143,180,221,.45);
+        background:linear-gradient(135deg, rgba(47,95,158,.18), rgba(47,95,158,.06) 60%);
+        border-color:rgba(47,95,158,.35);
         padding:22px 18px;
       }
       .link.featured .icon{background:var(--paper);color:var(--ink-2);border-color:transparent}
@@ -216,7 +216,7 @@
         border:1px solid var(--line);border-radius:18px;background:var(--card);
         transition:background .25s ease, border-color .25s ease;
       }
-      details.book:hover{border-color:rgba(143,180,221,.55)}
+      details.book:hover{border-color:rgba(47,95,158,.45)}
       details.book summary{
         display:flex;align-items:center;gap:16px;
         padding:18px;min-height:76px;cursor:pointer;list-style:none;
@@ -228,7 +228,7 @@
       .book-body p + p{margin-top:10px}
       .book-body .soon{
         display:inline-block;margin-top:14px;padding:6px 14px;
-        border:1px solid rgba(143,180,221,.55);border-radius:999px;
+        border:1px solid rgba(47,95,158,.45);border-radius:999px;
         font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
       }
 
@@ -256,7 +256,7 @@
 
       footer{
         padding:6px 20px 34px;text-align:center;
-        font-size:.82rem;font-weight:300;letter-spacing:.14em;color:rgba(185,196,212,.72);
+        font-size:.82rem;font-weight:300;letter-spacing:.14em;color:rgba(74,90,112,.85);
       }
 
       @media (min-width:900px){
